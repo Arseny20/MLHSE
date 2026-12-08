@@ -1,6 +1,8 @@
 # HW1 (pro): предсказание стоимости автомобилей
 
-## Структура репозитория
+## Cтримлит- https://bwggthvpubthohxcbszbqp.streamlit.app
+## Ссылка на git - https://github.com/Arseny20/MLHSE
+## Структура репозитория - https://bwggthvpubthohxcbszbqp.streamlit.app/
 
 - `AI_HW1_Regression_with_inference_pro.ipynb` — ноутбук со всеми экспериментами (EDA, препроцессинг, модели, Feature Engineering, метрики), запускается сверху вниз, output'ы сохранены;
 - `model.pickle` — словарь с обученным Ridge (на log цены), `ColumnTransformer` (скейлер и OneHot), медианами для пропусков и порогом обрезки пробега; создаётся последней ячейкой ноутбука;
